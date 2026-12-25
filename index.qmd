@@ -2,6 +2,7 @@
 title: "Stephan Smeekes"
 title-block-banner: img/WebsiteBanner.png
 toc: false
+toc-location: right
 ---
 
 
