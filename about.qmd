@@ -30,7 +30,7 @@ Maastricht University
 ::: {.callout-note collapse="true"}
 ## Professional Experience
 
-**Maastricht University** | *Professor of Econometrics* | 2024 - present
+**Maastricht University** | *Full Professor of Econometrics* | 2024 - present
 
 **Maastricht University** | *Associate Professor* | 2015 - 2024
 
@@ -67,7 +67,7 @@ Maastricht University
 
 ::: {.callout-note collapse="true"}
 ## Grants, Honors and Awards
-**SSH Open Competition L** | NWO | Econometric Intelligence for Complex Time Series | *with I. Wilms* | 2026 - 2032
+**SSH Open Competition L** | NWO | [Econometric Intelligence for Complex Time Series](https://doi.org/10.61686/FJUSZ02327) | *with I. Wilms* | 2027 - 2032
 
 **Elected Member** | [KNAW Young Academy](https://www.dejongeakademie.nl/) | 2019 - 2024
 

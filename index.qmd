@@ -14,7 +14,7 @@ My research focuses on the statistical analysis of time series data - developing
 
 I apply these tools to explore causality, trends, forecasting, and risk measurement across a range of fields - from macroeconomics and finance to interdisciplinary research on climate, environmental and medical applications.
 
-I led the NWO Veni project *Bootstrap Methods for Time-Varying Processes* and the NWO Vidi project  *Inference for High-Dimensional Econometric Time Series*, and was a member of the Dutch Young Academy ([De Jonge Akademie](https://www.dejongeakademie.nl/)).
+I led the NWO Veni project [Bootstrap Methods for Time-Varying Processes](https://www.nwo.nl/projecten/451-12-006-0) and the NWO Vidi project [Inference for High-Dimensional Econometric Time Series](https://www.nwo.nl/projecten/452-17-010-0), and was a member of the Dutch Young Academy ([De Jonge Akademie](https://www.dejongeakademie.nl/)).
 
 I also teach various courses in statistics, econometrics, and computational data science at  undergraduate and graduate levels.
 
