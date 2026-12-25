@@ -4,6 +4,12 @@ title-block-banner: img/Jungfraujoch.png
 reference-location: document
 ---
 
+### Working with Our Group
+
+Open positions available for PhD students or postdocs are announced through the [Maastricht University website](https://vacancies.maastrichtuniversity.nl/search/?createNewAlert=false&q=&optionsFacetsDD_facility=School+of+Business+and+Economics&optionsFacetsDD_dept=&optionsFacetsDD_city=&optionsFacetsDD_customfield1=&optionsFacetsDD_customfield2=) and [Academic Transfer](https://www.academictransfer.com/en/employer/maastricht-university/). I will announce open positions through [LinkedIn](https://www.linkedin.com/in/stephan-smeekes/).
+
+There is no point in emailing me about possibilities for a PhD or postdoc position. If no vacancies are formally announced, that means no positions are available.
+
 ### Personal Links {#sec-personal}
 
 * [Netherlands Econometric Study Group (NESG) <i class="bi bi-graph-up"></i>](http://www.nesg.nl/)
