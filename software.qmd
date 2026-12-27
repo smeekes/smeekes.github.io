@@ -37,6 +37,11 @@ The R package `PAGFL`, developed by Paul Haimerl, is available on [CRAN](https:/
 
 The R package `Autotune`, developed by Tathagata Sadhukhan, is available on [CRAN](https://cran.r-project.org/package=autotune) and [GitHub](https://github.com/Tathagata-S/Autotune). This package implements the *Autotune* method, as proposed in the paper "Autotune: fast, accurate, and automatic tuning parameter selection for LASSO."
 
+### StarTime {#sec-StarTime}
+##### R package for time series regressions with sparse tree-based aggregation
+
+The R package `StarTime`, developed by Marie Corillon, is available on [GitHub](https://github.com/MarieCorillon/StarTime). This package implements the *StarTime* method, as proposed in the paper "Sparse Tree-Based Aggregation for Time Series Regressions."
+
 ### Transmission Channel Analysis {#sec-TCA}
 ##### Toolbox for estimating dynamic transmission channels
 
